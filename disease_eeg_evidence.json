@@ -86,7 +86,7 @@
       "within_cohort_signal_supported_after_holm": false
     }
   },
-  "evidence_hash": "ec7b1da3b96d40456d20a5e4986b94ed2eec2a1cdff8852a226c48e7c7f3e7e9",
+  "evidence_hash": "66ed57b464742f09217115f0b6fd1d718190987fd065477b6581f6e273ef610a",
   "feature_pipeline": {
     "bands_hz": {
       "alpha": [
@@ -151,7 +151,7 @@
     "subjects_have_single_record_per_endpoint": true,
     "successful_subjects": 88
   },
-  "generated_at": "2026-11-30T12:00:46.338272+00:00",
+  "generated_at": "2026-12-07T11:53:27.952333+00:00",
   "limitations": [
     "A single public cohort is insufficient for external validation or a clinical claim.",
     "Fixed 60-second prefixes may not represent full-recording variability.",
