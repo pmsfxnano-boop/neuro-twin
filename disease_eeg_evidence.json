@@ -86,7 +86,7 @@
       "within_cohort_signal_supported_after_holm": false
     }
   },
-  "evidence_hash": "66ed57b464742f09217115f0b6fd1d718190987fd065477b6581f6e273ef610a",
+  "evidence_hash": "28009f1966a600849bc678eb13486f055569bfad119d9eca3de01bc87e4467b8",
   "feature_pipeline": {
     "bands_hz": {
       "alpha": [
@@ -151,7 +151,7 @@
     "subjects_have_single_record_per_endpoint": true,
     "successful_subjects": 88
   },
-  "generated_at": "2026-12-07T11:53:27.952333+00:00",
+  "generated_at": "2026-12-14T17:49:36.873759+00:00",
   "limitations": [
     "A single public cohort is insufficient for external validation or a clinical claim.",
     "Fixed 60-second prefixes may not represent full-recording variability.",
@@ -194,7 +194,7 @@
     "license": "CC0",
     "participants_tsv_sha256": "bd17cf02ec9733c9029d4a6d977b2918309b3c667ff9ceb1b5dce6e3cebccbc1",
     "participants_uri": "https://data.nemar.org/on004504/v1.0.0/participants.tsv",
-    "zarr_index_sha256": "1272f1aef60b4b6498b6e06d28c3cd9ecf46dddbf96c63b7fe461dc7a23d5ef7",
+    "zarr_index_sha256": "94e4c4f020eb037e6dd68c0316ded9825c80ece87caf5b2d5aac20d5ef73b507",
     "zarr_index_uri": "https://zarr.nemar.org/on004504/zarr/index.json"
   },
   "status": "PASS"
