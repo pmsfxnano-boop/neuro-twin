@@ -11,8 +11,8 @@
     "name": "persistence_last_observation"
   },
   "code_revision": "9bffb41cf8f133c54309b5a1904db450edc080ba",
-  "cycle_completed_at": "2026-12-23T22:40:04.322738+00:00",
-  "cycle_seconds": 1.736,
+  "cycle_completed_at": "2026-12-24T05:18:42.815278+00:00",
+  "cycle_seconds": 1.701,
   "dataset_id": "uci-parkinsons-telemonitoring-189",
   "dataset_version": "DOI-10.24432/C5ZS3N",
   "latent_identifiability": {
@@ -70,7 +70,7 @@
     1.6093043303939458e-07,
     0.05604466456392101
   ],
-  "live_runtime_id": "rt_c3e78aa505387c96318773b5",
+  "live_runtime_id": "rt_ddf439fce06308abe417788e",
   "live_subject_id": "1",
   "population_learning": {
     "excluded_subject": "1",
@@ -153,7 +153,7 @@
     "model_rmse": 0.007133821925219771,
     "relative_improvement": 0.9655521932432951
   },
-  "runtime_result_hash": "65da22f486745ea574d83c413fb5e9624569b63b9933ac3ffba158cedc79d8e4",
+  "runtime_result_hash": "c96b2a6eaec7ce151d3a8b0ffdf85b0ddd0516ecc3a875b393adad6362416c92",
   "scientific_status": "PASS_WITH_LIMITATIONS",
   "source_name": "UCI Parkinsons Telemonitoring",
   "source_raw_sha256": "2f82bb0ef96fa7d8d7edf4d97b89173e07c2cca7723440a64bc38918a83345df",
